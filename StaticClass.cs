@@ -24,6 +24,12 @@ static class Settings
         get;
         set;
     }
+
+    // you can also do this to prevent objects creation 
+    private Settings()
+    {
+
+    }
 }
 
 class Program
